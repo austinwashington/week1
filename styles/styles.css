@@ -1,4 +1,16 @@
 #twitch{
-    border-radius:10px;
-   padding:40px;
+    border-radius:16px;
+   padding:100px;
+   background-color: rgb(255, 255, 255);
+}
+body{
+    background-color: black;
+    color: purple;
+    text-align: center;
+}
+#before18{
+    text-align: center;
+    width: 600px;
+    border-radius: 16px;
+    
 }
